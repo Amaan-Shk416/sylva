@@ -1,0 +1,295 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Material Symbols Outlined base rendering rules.
+ * Required for the variable icon font to render glyphs instead of raw text.
+ * The font is loaded in index.html from Google Fonts.
+ */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined', sans-serif;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+@layer base {
+  :root {
+    /* Colors */
+    --color-surface-tint-rgb: 89 94 108;
+    --color-surface-tint: rgb(var(--color-surface-tint-rgb));
+    --color-surface-bright-rgb: 248 249 250;
+    --color-surface-bright: rgb(var(--color-surface-bright-rgb));
+    --color-surface-dim-rgb: 217 218 219;
+    --color-surface-dim: rgb(var(--color-surface-dim-rgb));
+    --color-on-tertiary-fixed-variant-rgb: 11 13 233;
+    --color-on-tertiary-fixed-variant: rgb(var(--color-on-tertiary-fixed-variant-rgb));
+    --color-background-rgb: 248 249 250;
+    --color-background: rgb(var(--color-background-rgb));
+    --color-surface-variant-rgb: 225 227 228;
+    --color-surface-variant: rgb(var(--color-surface-variant-rgb));
+    --color-secondary-fixed-dim-rgb: 183 200 225;
+    --color-secondary-fixed-dim: rgb(var(--color-secondary-fixed-dim-rgb));
+    --color-surface-container-rgb: 237 238 239;
+    --color-surface-container: rgb(var(--color-surface-container-rgb));
+    --color-on-surface-variant-rgb: 69 70 76;
+    --color-on-surface-variant: rgb(var(--color-on-surface-variant-rgb));
+    --color-on-surface-rgb: 25 28 29;
+    --color-on-surface: rgb(var(--color-on-surface-rgb));
+    --color-inverse-primary-rgb: 194 198 214;
+    --color-inverse-primary: rgb(var(--color-inverse-primary-rgb));
+    --color-secondary-rgb: 80 95 118;
+    --color-secondary: rgb(var(--color-secondary-rgb));
+    --color-tertiary-container-rgb: 0 0 121;
+    --color-tertiary-container: rgb(var(--color-tertiary-container-rgb));
+    --color-primary-fixed-rgb: 222 226 243;
+    --color-primary-fixed: rgb(var(--color-primary-fixed-rgb));
+    --color-on-secondary-container-rgb: 84 100 122;
+    --color-on-secondary-container: rgb(var(--color-on-secondary-container-rgb));
+    --color-moss-green-rgb: 77 124 15;
+    --color-moss-green: rgb(var(--color-moss-green-rgb));
+    --color-surface-container-lowest-rgb: 255 255 255;
+    --color-surface-container-lowest: rgb(var(--color-surface-container-lowest-rgb));
+    --color-on-tertiary-container-rgb: 111 120 255;
+    --color-on-tertiary-container: rgb(var(--color-on-tertiary-container-rgb));
+    --color-surface-container-high-rgb: 231 232 233;
+    --color-surface-container-high: rgb(var(--color-surface-container-high-rgb));
+    --color-secondary-fixed-rgb: 211 228 254;
+    --color-secondary-fixed: rgb(var(--color-secondary-fixed-rgb));
+    --color-lavender-mist-rgb: 233 213 255;
+    --color-lavender-mist: rgb(var(--color-lavender-mist-rgb));
+    --color-tertiary-rgb: 0 0 47;
+    --color-tertiary: rgb(var(--color-tertiary-rgb));
+    --color-primary-fixed-dim-rgb: 194 198 214;
+    --color-primary-fixed-dim: rgb(var(--color-primary-fixed-dim-rgb));
+    --color-on-secondary-fixed-variant-rgb: 56 72 93;
+    --color-on-secondary-fixed-variant: rgb(var(--color-on-secondary-fixed-variant-rgb));
+    --color-error-rgb: 186 26 26;
+    --color-error: rgb(var(--color-error-rgb));
+    --color-outline-rgb: 118 119 124;
+    --color-outline: rgb(var(--color-outline-rgb));
+    --color-error-container-rgb: 255 218 214;
+    --color-error-container: rgb(var(--color-error-container-rgb));
+    --color-surface-container-highest-rgb: 225 227 228;
+    --color-surface-container-highest: rgb(var(--color-surface-container-highest-rgb));
+    --color-on-primary-rgb: 255 255 255;
+    --color-on-primary: rgb(var(--color-on-primary-rgb));
+    --color-primary-rgb: 3 6 17;
+    --color-primary: rgb(var(--color-primary-rgb));
+    --color-on-background-rgb: 25 28 29;
+    --color-on-background: rgb(var(--color-on-background-rgb));
+    --color-on-primary-fixed-rgb: 22 27 39;
+    --color-on-primary-fixed: rgb(var(--color-on-primary-fixed-rgb));
+    --color-soft-gold-rgb: 245 158 11;
+    --color-soft-gold: rgb(var(--color-soft-gold-rgb));
+    --color-ocean-teal-rgb: 13 148 136;
+    --color-ocean-teal: rgb(var(--color-ocean-teal-rgb));
+    --color-on-secondary-fixed-rgb: 11 28 48;
+    --color-on-secondary-fixed: rgb(var(--color-on-secondary-fixed-rgb));
+    --color-primary-container-rgb: 26 31 43;
+    --color-primary-container: rgb(var(--color-primary-container-rgb));
+    --color-on-tertiary-rgb: 255 255 255;
+    --color-on-tertiary: rgb(var(--color-on-tertiary-rgb));
+    --color-outline-variant-rgb: 198 198 204;
+    --color-outline-variant: rgb(var(--color-outline-variant-rgb));
+    --color-secondary-container-rgb: 208 225 251;
+    --color-secondary-container: rgb(var(--color-secondary-container-rgb));
+    --color-on-error-container-rgb: 147 0 10;
+    --color-on-error-container: rgb(var(--color-on-error-container-rgb));
+    --color-inverse-surface-rgb: 46 49 50;
+    --color-inverse-surface: rgb(var(--color-inverse-surface-rgb));
+    --color-tertiary-fixed-rgb: 224 224 255;
+    --color-tertiary-fixed: rgb(var(--color-tertiary-fixed-rgb));
+    --color-aurora-blue-rgb: 0 153 255;
+    --color-aurora-blue: rgb(var(--color-aurora-blue-rgb));
+    --color-warm-ivory-rgb: 252 251 247;
+    --color-warm-ivory: rgb(var(--color-warm-ivory-rgb));
+    --color-on-tertiary-fixed-rgb: 0 0 110;
+    --color-on-tertiary-fixed: rgb(var(--color-on-tertiary-fixed-rgb));
+    --color-inverse-on-surface-rgb: 240 241 242;
+    --color-inverse-on-surface: rgb(var(--color-inverse-on-surface-rgb));
+    --color-on-secondary-rgb: 255 255 255;
+    --color-on-secondary: rgb(var(--color-on-secondary-rgb));
+    --color-on-primary-fixed-variant-rgb: 66 71 84;
+    --color-on-primary-fixed-variant: rgb(var(--color-on-primary-fixed-variant-rgb));
+    --color-tertiary-fixed-dim-rgb: 191 194 255;
+    --color-tertiary-fixed-dim: rgb(var(--color-tertiary-fixed-dim-rgb));
+    --color-surface-rgb: 248 249 250;
+    --color-surface: rgb(var(--color-surface-rgb));
+    --color-surface-container-low-rgb: 243 244 245;
+    --color-surface-container-low: rgb(var(--color-surface-container-low-rgb));
+    --color-on-primary-container-rgb: 130 134 150;
+    --color-on-primary-container: rgb(var(--color-on-primary-container-rgb));
+    --color-on-error-rgb: 255 255 255;
+    --color-on-error: rgb(var(--color-on-error-rgb));
+    --color-setosa-rgb: 13 148 136;
+    --color-setosa: rgb(var(--color-setosa-rgb));
+    --color-versicolor-rgb: 245 158 11;
+    --color-versicolor: rgb(var(--color-versicolor-rgb));
+    --color-virginica-rgb: 233 213 255;
+    --color-virginica: rgb(var(--color-virginica-rgb));
+
+    /* Spacing */
+    --spacing-gutter: 32px;
+    --spacing-unit: 8px;
+    --spacing-margin-desktop: 64px;
+    --spacing-section-gap: 120px;
+    --spacing-margin-mobile: 20px;
+    --spacing-container-max: 1280px;
+
+    /* Border Radius */
+    --radius-default: 0.25rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-full: 9999px;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(226, 232, 240, 0.5);
+  }
+  
+  .aurora-glow {
+    filter: blur(120px);
+    opacity: 0.15;
+    pointer-events: none;
+  }
+  
+  .text-gradient {
+    background: linear-gradient(135deg, #030611 0%, #0099FF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    box-shadow: 0 4px 24px -4px rgba(3, 6, 17, 0.04), 0 12px 48px -12px rgba(3, 6, 17, 0.02);
+    border-radius: 24px;
+  }
+  
+  .ambient-shadow {
+    box-shadow: 0 20px 40px -10px rgba(3, 6, 17, 0.04);
+  }
+
+  .flow-arrow::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: -16px;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 1px;
+    background-color: var(--color-outline-variant);
+  }
+
+  .flow-arrow:last-child::after {
+    display: none;
+  }
+  
+  .ai-step-line {
+    position: absolute;
+    left: 20px;
+    top: 40px;
+    bottom: 0;
+    width: 1px;
+    background-color: var(--color-surface-variant);
+    z-index: 0;
+  }
+
+  /* 
+   * Tailwind v3 cannot produce valid gradient CSS when color tokens are CSS custom
+   * properties (var(--color-*)). The gradient stops are unresolvable at paint time.
+   * This class encodes the Final CTA panel gradient using the exact locked Stitch hex
+   * values. It is the single authoritative definition — do not duplicate these values
+   * elsewhere in the codebase.
+   * Source: landing.html tailwind-config → primary:#030611, primary-container:#1a1f2b,
+   *         primary-fixed:#dee2f3
+   */
+  .cta-gradient {
+    background: linear-gradient(to bottom right, #030611, #1a1f2b, #dee2f3);
+  }
+}
+
+@layer utilities {
+  /* Custom Range Slider Styling */
+  input[type=range] {
+    -webkit-appearance: none;
+    width: 100%;
+    background: transparent;
+  }
+  
+  input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    cursor: pointer;
+    margin-top: -8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.1s;
+  }
+  
+  input[type=range]::-webkit-slider-thumb:hover {
+    transform: scale(1.1);
+  }
+
+  input[type=range]::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 4px;
+    cursor: pointer;
+    background: var(--color-surface-variant);
+    border-radius: 2px;
+  }
+  
+  input[type=range]:focus::-webkit-slider-runnable-track {
+    background: var(--color-primary-fixed-dim);
+  }
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #e1e3e4;
+    border-radius: 10px;
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Hide browser spinner controls on numeric inputs */
+.no-spinner::-webkit-outer-spin-button,
+.no-spinner::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.no-spinner[type="number"] {
+  -moz-appearance: textfield;
+}
